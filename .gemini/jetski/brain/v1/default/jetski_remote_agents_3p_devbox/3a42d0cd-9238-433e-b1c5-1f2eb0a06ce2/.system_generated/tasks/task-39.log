@@ -1,0 +1,45 @@
+npm notice run npx
+npm notice run 'create-next-app' good-wheels --ts --tailwind --eslint --app --src-dir --import-alias @/* --use-npm --yes --disable-git
+Creating a new Next.js app in /home/antigravity/good-wheels.
+
+Using npm.
+
+Initializing project with template: app-tw 
+
+
+Installing dependencies:
+- react
+- react-dom
+- next
+
+Installing devDependencies:
+- typescript
+- @types/node
+- @types/react
+- @types/react-dom
+- @tailwindcss/postcss
+- tailwindcss
+- eslint
+- eslint-config-next
+- @eslint/eslintrc
+
+npm warn deprecated eslint@9.39.5: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 327 packages, and audited 334 packages in 45s
+
+141 packages are looking for funding
+  run `npm fund` for details
+
+2 vulnerabilities (1 moderate, 1 high)
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+Skipping git initialization.
+
+Success! Created good-wheels at /home/antigravity/good-wheels
+
+A new version of `create-next-app` is available!
+You can update by running: npm i -g create-next-app
+

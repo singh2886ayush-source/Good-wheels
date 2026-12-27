@@ -1,0 +1,33 @@
+0 verbose cli /opt/nvm/versions/node/v22.23.5/bin/node /opt/nvm/versions/node/v22.23.5/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@12.2.2
+2 info using node@v22.23.5
+3 silly config load:file:/opt/nvm/versions/node/v22.23.5/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/antigravity/.npmrc
+5 silly config load:file:/opt/nvm/versions/node/v22.23.5/etc/npmrc
+6 verbose title npm exec create-next-app@15 good-wheels --ts --tailwind --eslint --app --src-dir --import-alias @/* --use-npm --yes --disable-git
+7 verbose argv "exec" "--yes" "--" "create-next-app@15" "good-wheels" "--ts" "--tailwind" "--eslint" "--app" "--src-dir" "--import-alias" "@/*" "--use-npm" "--yes" "--disable-git"
+8 verbose logfile logs-max:10 dir:/home/antigravity/.npm/_logs/2026-12-27T09_23_35_922Z-
+9 verbose logfile /home/antigravity/.npm/_logs/2026-12-27T09_23_35_922Z-debug-0.log
+10 silly logfile done cleaning log files
+11 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+12 http fetch GET 200 https://registry.npmjs.org/create-next-app 140ms (cache revalidated)
+13 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+14 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+15 silly idealTree buildDeps
+16 silly fetch manifest create-next-app@15.5.31
+17 silly packumentCache full:https://registry.npmjs.org/create-next-app cache-miss
+18 http cache https://registry.npmjs.org/create-next-app 42ms (cache hit)
+19 silly packumentCache full:https://registry.npmjs.org/create-next-app set size:10757780 disposed:false
+20 silly placeDep ROOT create-next-app@15.5.31 REPLACE for:  want: 15.5.31
+21 silly reify moves {}
+22 silly audit bulk request { 'create-next-app': [ '15.5.31' ] }
+23 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 92ms
+24 silly audit report {}
+25 notice run npx
+26 notice run 'create-next-app' good-wheels --ts --tailwind --eslint --app --src-dir --import-alias @/* --use-npm --yes --disable-git
+27 verbose cwd /home/antigravity
+28 verbose os Linux 6.18.65
+29 verbose node v22.23.5
+30 verbose npm  v12.2.2
+31 verbose exit 0
+32 info ok

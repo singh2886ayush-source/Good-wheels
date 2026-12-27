@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-obsidian: #050506;
+  --color-surface: #0b0b0e;
+  --color-surface-2: #121216;
+  --color-surface-3: #18181e;
+  --color-silver: #d4d7dd;
+  --color-silver-bright: #f2f4f7;
+  --color-silver-muted: #8a8f9b;
+  --color-racing-red: #d5001c;
+  --color-racing-red-bright: #ff1e38;
+  --color-line: rgba(255, 255, 255, 0.08);
+  --color-line-strong: rgba(255, 255, 255, 0.16);
+  --font-display: var(--font-space-grotesk), "Helvetica Neue", Arial, sans-serif;
+  --font-sans: var(--font-inter), "Helvetica Neue", Arial, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #050506;
+  --fg: #f2f4f7;
+  --accent: #d5001c;
+}
+
+html {
+  background-color: #050506;
+  color: #f2f4f7;
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: #050506;
+  color: #f2f4f7;
+  font-family: var(--font-inter), "Helvetica Neue", Arial, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(213, 0, 28, 0.35);
+  color: #ffffff;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050506;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(213, 0, 28, 0.7);
+}
+
+/* Subtle film grain overlay (from scroll-site-generator polish rules) */
+.film-grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  opacity: 0.028;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.65) 0.5px, transparent 0.5px);
+  background-size: 3px 3px;
+}
+
+/* Seamless edge blend for studio photography */
+.img-blend {
+  mask-image: radial-gradient(ellipse 92% 90% at 50% 50%, #000 58%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 92% 90% at 50% 50%, #000 58%, transparent 100%);
+}
+
+/* Subtle glass surface */
+.glass-panel {
+  background: linear-gradient(145deg, rgba(20, 20, 26, 0.72) 0%, rgba(8, 8, 11, 0.78) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.glass-panel-strong {
+  background: linear-gradient(160deg, rgba(24, 24, 30, 0.88) 0%, rgba(8, 8, 11, 0.92) 100%);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+/* Metallic sheen text helper for non-keyword wordmarks */
+.metal-text {
+  background: linear-gradient(180deg, #ffffff 0%, #d4d7dd 52%, #868b96 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Sleek range slider */
+input[type="range"].gw-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  outline: none;
+}
+input[type="range"].gw-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #f2f4f7;
+  border: 2px solid #d5001c;
+  cursor: pointer;
+  box-shadow: 0 0 12px rgba(213, 0, 28, 0.5);
+  transition: transform 0.15s ease;
+}
+input[type="range"].gw-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}
+input[type="range"].gw-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #f2f4f7;
+  border: 2px solid #d5001c;
+  cursor: pointer;
+}
+
+/* Subtle horizontal marquee / hide scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Display typography */
+.font-display {
+  font-family: var(--font-space-grotesk), "Helvetica Neue", Arial, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse,
+  .animate-bounce,
+  .animate-spin {
+    animation: none !important;
+  }
+}
